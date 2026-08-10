@@ -1,0 +1,5 @@
+.env
+.auth_token
+
+# Real email data: never commit
+mailwise-dataset/data/

@@ -1,0 +1,88 @@
+[
+  {
+    "concept": "Academic",
+    "variants": [
+      {
+        "name": "Academic",
+        "description": "University, degrees, research papers, and scholarly work"
+      },
+      {
+        "name": "University",
+        "description": "Exams, professors, assignments, and research"
+      },
+      {
+        "name": "Research",
+        "description": "Machine learning, AI papers, research projects, journals"
+      }
+    ]
+  },
+  {
+    "concept": "Job/Work",
+    "variants": [
+      {
+        "name": "Job/Work",
+        "description": "Jobs, internships, work, employment related things"
+      },
+      {
+        "name": "Placements",
+        "description": "Interviews, internships, recruiters, job applications"
+      },
+      {
+        "name": "Career",
+        "description": "Professional networking, job offers, employment opportunities"
+      }
+    ]
+  },
+  {
+    "concept": "Finance",
+    "variants": [
+      {
+        "name": "Finance",
+        "description": "Payments, invoices, taxes, bank"
+      },
+      {
+        "name": "Banking",
+        "description": "Account updates, transactions, banking notifications"
+      }
+    ]
+  },
+  {
+    "concept": "Shopping",
+    "variants": [
+      {
+        "name": "Shopping",
+        "description": "Orders, deliveries, Amazon"
+      },
+      {
+        "name": "E-commerce",
+        "description": "Online orders, shipping updates, receipts"
+      }
+    ]
+  },
+  {
+    "concept": "Updates",
+    "variants": [
+      {
+        "name": "Updates",
+        "description": "Service updates, time-sensitive event notifications"
+      },
+      {
+        "name": "Alerts",
+        "description": "Important notifications, security alerts, service changes"
+      }
+    ]
+  },
+  {
+    "concept": "Social",
+    "variants": [
+      {
+        "name": "Social",
+        "description": "Personal communications and social media notifications."
+      },
+      {
+        "name": "Networking",
+        "description": "LinkedIn updates, Twitter, friend requests"
+      }
+    ]
+  }
+]

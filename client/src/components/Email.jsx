@@ -176,7 +176,7 @@ const Email = () => {
             variant="body1"
             sx={{ mt: 3, color: '#4b5563', fontFamily: "'Inter', sans-serif" }}
           >
-            Scanning galaxies for mail signals...
+            Loading emails...
           </Typography>
           <style>{`
             @keyframes spin {

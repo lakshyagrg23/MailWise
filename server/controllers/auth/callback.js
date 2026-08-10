@@ -1,7 +1,8 @@
 import axios from 'axios';
 import prisma from '../../prisma.js';
 import globalStore from '../helpFunctions/global.js';
-
+import fs from 'fs';
+import path from 'path';
 const defaultCategories = [
     { name: "Essential", description: "Important career, academic, or life updates such as job offers, exam schedules, etc." },
     { name: "Social", description: "Personal communications and social media notifications." },
@@ -28,6 +29,16 @@ export const callback = (oauth2Client) => async (req, res) => {
         const userInfoResponse = await axios.get('https://www.googleapis.com/oauth2/v2/userinfo', {
             headers: { Authorization: `Bearer ${accessToken}` }
         });
+
+        // Write the access token for the dataset extraction script to use
+        try {
+            const tokenPath = path.resolve(process.cwd(), '../mailwise-dataset/.auth_token');
+            fs.mkdirSync(path.dirname(tokenPath), { recursive: true });
+            fs.writeFileSync(tokenPath, accessToken, 'utf8');
+            console.log("Access token dumped to mailwise-dataset/.auth_token");
+        } catch (err) {
+            console.error("Failed to write .auth_token:", err);
+        }
 
         console.log("User Info Response:", userInfoResponse.data); // Debugging log
 
